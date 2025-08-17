@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+header{
+    background-color: chocolate;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+#products{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+h2{
+    color: chocolate;
+    margin-bottom: 20px;
+}
+ol{
+    list-style-type: decimal;
+    padding-left: 20px;
+    
+}
+#households{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 20px 30px rgb(12, 12, 12);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+footer{
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+#order{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 1px rgba(0,0,0,0.1);
+}
+input{
+    width: 100%;
+    padding: 10px; 
+    margin: 10px 0;
+    border: 1px solid #2874cc;
+    border-radius: 4px;
+}
+button{
+    background-color: #2874cc;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
